@@ -1,4 +1,8 @@
 # BRCGBAEmuDJ
+
+<img width="1149" height="449" alt="jgeak4jgkeajgjb43" src="https://github.com/user-attachments/assets/538d436f-a313-4553-9799-0771f800e792" />
+
+
 Game Boy emulator for BombRush Cyberfunk. Two screens version.
 
-<img width="256" height="256" alt="appicon" src="https://github.com/user-attachments/assets/ae51f518-b652-46e8-850f-b107ab8e030f" />
+
